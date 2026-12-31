@@ -1,0 +1,82 @@
+{
+  "name": "parachute-pet",
+  "version": "1.0.0",
+  "description": "A 3D desktop buddy and its cat that climb your screen, play and parachute down",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "node build/windows.js"
+  },
+  "build": {
+    "appId": "com.parachutepet.desktop",
+    "productName": "Parachute Pet",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "app.js",
+      "pet3d.js",
+      "cat3d.js",
+      "mouse3d.js",
+      "flag.js",
+      "settings.js",
+      "reminders.js",
+      "holidays.js",
+      "workday.js",
+      "speech.js",
+      "meow.js",
+      "sign.html",
+      "sign-preload.js",
+      "sign3d.js",
+      "fonts.js",
+      "teams-watch.ps1",
+      "torn3d.js",
+      "gags3d.js",
+      "work3d.js",
+      "activity.js",
+      "activity-watch.ps1",
+      "summary.js",
+      "summary.html",
+      "summary-page.js",
+      "summary-preload.js",
+      "!node_modules/three/src${/*}",
+      "!node_modules/three/build/three.{cjs,nodes.js,tsl.js,webgpu.js}",
+      {
+        "from": "node_modules/three/examples/jsm",
+        "to": "node_modules/three/examples/jsm",
+        "filter": [
+          "environments/RoomEnvironment.js",
+          "geometries/RoundedBoxGeometry.js",
+          "geometries/TextGeometry.js",
+          "loaders/FontLoader.js"
+        ]
+      }
+    ],
+    "asarUnpack": [
+      "teams-watch.ps1",
+      "activity-watch.ps1"
+    ],
+    "win": {
+      "target": [
+        "dir"
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "Parachute-Pet-${version}-Windows.${ext}"
+    },
+    "electronLanguages": [
+      "en-US"
+    ],
+    "extraMetadata": {
+      "productName": "Parachute Pet"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "author": "Parachute Pet"
+}

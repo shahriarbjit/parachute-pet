@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Summarize my day</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'">
+<style>
+  body { margin: 0; height: 100vh; box-sizing: border-box; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; background: #f3faf8; color: #17342f; font: 15px/1.5 "Segoe UI", sans-serif; }
+  h1 { margin: 0; font-size: 21px; color: #0b4f48; } p { margin: 0; }
+  #text { flex: 1; min-height: 0; overflow: auto; white-space: pre-wrap; user-select: text; background: #fff; border: 1px solid #cfe5e0; border-radius: 12px; padding: 14px 16px; }
+  #text.log { font: 12.5px/1.5 Consolas, monospace; white-space: pre; }
+  label { display: flex; gap: 8px; align-items: center; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; }
+  button { border: 1px solid #14857b; border-radius: 10px; padding: 9px 16px; font: 600 14px "Segoe UI", sans-serif; background: #fff; color: #0f6b63; cursor: pointer; }
+  button.main { background: #14857b; color: #fff; } button:disabled { opacity: .5; cursor: default; }
+  button:focus-visible, input:focus-visible, #text:focus-visible { outline: 3px solid #f4845f; outline-offset: 2px; }
+  #error { color: #a3262a; font-weight: 600; } [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<h1 id="title">Summarize my day</h1>
+<p id="info"></p>
+<p id="error" role="alert" hidden></p>
+<div id="text" tabindex="0" aria-live="polite"></div>
+<label id="hideRow"><input type="checkbox" id="hide"> Hide people's names and page titles</label>
+<div class="row" id="buttons"></div>
+<script src="summary-page.js"></script>
+</body>
+</html>

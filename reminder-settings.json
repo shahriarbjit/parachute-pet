@@ -1,0 +1,33 @@
+{
+  "sound": true,
+  "teams": true,
+  "teamsName": true,
+  "teamsAll": false,
+  "activity": true,
+  "reacts": true,
+  "letters": true,
+  "follow": true,
+  "saver": true,
+  "hideNames": false,
+  "meow": true,
+  "hourly": true,
+  "chat": 5,
+  "holiday": true,
+  "warn": true,
+  "rest": 60,
+  "tube": 45,
+  "screen": 8,
+  "late": 22,
+  "told": {
+    "tube": "2026-12-31"
+  },
+  "work": true,
+  "lunch": 13,
+  "leave": 17,
+  "weekend": 67,
+  "said": {
+    "lunch": "2026-12-31",
+    "back": "2026-12-31"
+  },
+  "size": 0.57
+}

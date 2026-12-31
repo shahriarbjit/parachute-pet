@@ -1,0 +1,5 @@
+# Keep every file exactly as it is, on every PC
+* -text
+# GitHub takes no single file over 100 MB: these two are kept in Git LFS (Git for Windows gets them by itself)
+node_modules/electron/dist/electron.exe filter=lfs diff=lfs merge=lfs -text
+dist/*.exe filter=lfs diff=lfs merge=lfs -text
